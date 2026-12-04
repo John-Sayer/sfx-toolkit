@@ -1,0 +1,10 @@
+[
+  {
+    "name": "示例：正弦参考音与削波噪声候选",
+    "ref": "out/sine_440.wav",
+    "cand": [
+      "out/noise_clipped.wav",
+      "out/sweep_100_8000.wav"
+    ]
+  }
+]

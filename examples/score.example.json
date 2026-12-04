@@ -1,0 +1,19 @@
+[
+  {
+    "name": "示例：正弦与噪声",
+    "files": [
+      "out/sine_440.wav",
+      "out/noise_clipped.wav"
+    ],
+    "texts": [
+      "a clean 440 hz sine tone",
+      "steady white noise"
+    ],
+    "labels": [
+      "Sine wave",
+      "Harmonic",
+      "White noise",
+      "Noise"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+-r requirements.txt
+
+# CLAP / AST 推理所需。GPU 版 torch 请按 https://pytorch.org 的说明单独安装，
+# 例如：pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.1
+transformers>=4.35

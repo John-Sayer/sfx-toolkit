@@ -1,0 +1,42 @@
+sfx-toolkit
+Copyright 2026 John-Sayer
+
+本仓库的源代码以 Apache License 2.0 授权，全文见 LICENSE。
+
+本仓库不包含下列第三方软件、模型权重或音频素材，只在运行时调用，或由使用者自行获取。
+各项目的许可以其官方发布为准。
+
+一、运行时依赖
+
+1. NumPy — BSD-3-Clause — https://numpy.org
+2. librosa — ISC — https://librosa.org
+3. python-soundfile — BSD-3-Clause — https://github.com/bastibe/python-soundfile
+4. PyTorch — BSD-3-Clause，另附附加条款 — https://pytorch.org
+5. Hugging Face Transformers — Apache-2.0 — https://github.com/huggingface/transformers
+6. FFmpeg（可选，仅 compare 画频谱图时调用）— 默认构建为 LGPL-2.1-or-later，
+   某些构建含 GPL 组件；以所用构建的许可为准 — https://ffmpeg.org/legal.html
+
+二、模型权重（不随本仓库分发）
+
+1. Audio Spectrogram Transformer（AST）
+   模型：MIT/ast-finetuned-audioset-10-10-0.4593
+   模型卡标注：BSD-3-Clause（2026-12 核实）
+   上游代码：https://github.com/YuanGongND/ast（BSD-3-Clause）
+   训练数据：AudioSet；其本体（ontology）为 CC BY 4.0
+   说明：权重由使用者自行下载，使用前请以模型主页为准。
+
+2. LAION CLAP
+   模型：laion/larger_clap_general
+   模型卡标注：Apache-2.0（2026-12 核实）
+   项目：https://github.com/LAION-AI/CLAP
+   说明：权重由使用者自行下载。训练数据可能另有许可或使用条款，
+   商用前请以模型主页和训练数据说明为准。
+
+3. AudioSet 类别名称
+   来源：AudioSet ontology，CC BY 4.0
+   https://research.google.com/audioset/
+
+三、音频素材
+
+examples/ 下的示例 WAV 由 examples/make_test_wav.py 生成，
+不包含任何商业音效库素材，也不随仓库提交。

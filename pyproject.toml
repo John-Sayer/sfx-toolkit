@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sfx-toolkit"
+version = "0.1.0"
+description = "给独立游戏开发者的本地音效检查、对比、检索与打分工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "John-Sayer" }]
+keywords = ["audio", "sound-effects", "gamedev", "clap", "audioset", "librosa"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+compare = ["librosa>=0.10", "soundfile>=0.12"]
+clap = ["torch>=2.1", "transformers>=4.35", "librosa>=0.10", "soundfile>=0.12"]
+
+[project.scripts]
+sfx = "sfx_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sfx_toolkit*"]

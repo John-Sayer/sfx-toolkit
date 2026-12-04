@@ -1,0 +1,49 @@
+# 模型权重与缓存
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
+
+# 音频素材（示例由 examples/make_test_wav.py 生成，不入库）
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.aif
+*.aiff
+
+# 生成输出
+out/
+output/
+tmp/
+*.npz
+score.md
+score.json
+report.md
+spec_*.png
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本机私密检查清单
+tools/*.local.txt
+*.local.txt
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
